@@ -656,5 +656,37 @@ const products = [
       "apparel",
       "mens"
     ]
+  },
+  {
+    id: "id1",
+    image: "images/products/backpack.jpg",
+    name: "Striver Backpack",
+    rating: {
+      stars: 4.5,
+      count: 2157
+    },
+    priceCents: 2400,
+    keywords: [
+      "leather",
+      "backpack",
+      "college",
+      "mens"
+    ]
+  },
+  {
+    id: "id2",
+    image: "images/products/umbrella.jpg",
+    name: "Mountain Umbrella",
+    rating: {
+      stars: 4.0,
+      count: 2000
+    },
+    priceCents: 1223,
+    keywords: [
+      "durable",
+      "umbrella",
+      "quality",
+      "daily use"
+    ]
   }
 ];
